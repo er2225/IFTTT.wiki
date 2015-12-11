@@ -1,5 +1,1 @@
-Welcome to the IFTTT wiki!
-
-''''sql
-select *
-from public.kickstarter
+Welcome to the IFTTT Wiki!
